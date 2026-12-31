@@ -1,5 +1,7 @@
 # MitoFlux Counter
 
+[![DOI](https://zenodo.org/badge/github/1284459675.svg)](https://doi.org/10.5281/zenodo.25820577)
+
 A Fiji/ImageJ macro for manual quantification of mitochondrial flux in live-cell time-lapse microscopy. Allows users to count how many mitochondria cross a defined ROI.
 
 The macro provides a guided workflow for counting mitochondrial crossing events across user-defined neurite reference lines. It standardises data collection by controlling playback, recording crossing counts, and exporting results in a consistent CSV format.
@@ -122,6 +124,9 @@ Columns include:
 - Use the same scoring criteria throughout an experiment.
 
 ---
+# Cite this Repo
+
+Image analysis was performed using a custom Fiji/ImageJ macro (Maddock, 2026), with source code and documentation available on GitHub and the archived software available through Zenodo (https://doi.org/10.5281/zenodo.25820577).
 
 
 
